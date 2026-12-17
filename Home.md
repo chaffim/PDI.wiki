@@ -1,7 +1,7 @@
 ![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTEbw100px.png?raw=true)
 
 # PDI
-**FGA0014 - Processamento Digital de Imagens ([PDI](https://github.com/chaffim/PDI))**
+**FGA0015 - Processamento Digital de Imagens ([PDI](https://github.com/chaffim/PDI))**
 <br />
 
 *Disciplina Optativa de Graduação em Engenharia Eletrônica da Universidade de Brasília - UnB*
@@ -36,6 +36,6 @@ Créditos: 4 integralizáveis; Carga horária semanal prevista: 8 horas (4 horas
 ---
 
 
-### FGA0014 - Processamento Digital de Imagens:
+### FGA0015 - Processamento Digital de Imagens:
 
 [PDI](https://github.com/chaffim/PDI)
